@@ -1,5 +1,3 @@
-# Business understanding
-
 ## Identifying your business goals
 
 ### Background
