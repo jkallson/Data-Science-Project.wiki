@@ -39,7 +39,7 @@ Developer - Software developer
 
 ### Costs and benefits
 
-There are no costs for the project. The benefit of the project upon success would hopefully be a passing grade.
+There are no monetary costs for the project but there is a time cost which is at least 30 man-hours per team member so in total of at least 60 man-hours. The benefit of the project upon success would hopefully be a passing grade.
 
 <br>
 <br>
