@@ -35,7 +35,7 @@ Risks for this project are the lack of time and there might also occur lack of m
 
 ### Terminology
 
-TODO
+Developer - Software developer
 
 ### Costs and benefits
 
