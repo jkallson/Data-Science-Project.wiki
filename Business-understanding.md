@@ -22,10 +22,24 @@ TODO: Job satisfaction measurement
 ## Assessing your situation
 
 ### Inventory of resources
+
+To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) with nearly 90,000 respondents and up to 84 questions. To find more precise result of how certain skills are affecting salary, we are using the average salary data (link) of x countries to find how does the respondents salary relate to their corresponding country's average salary.
+
 ### Requirements, assumptions, and constraints
+
+Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a salary predicting AI(?), list of skills ranked by their earning potential and the secret towards job satisfaction something something...
+
 ### Risks and contingencies
+
+Risks for this project are the lack of time and there might also occur lack of motivation on some days. Contingencies for these risks are continuous hard working and not leaving the work on the day before deadline.
+
 ### Terminology
+
+TODO
+
 ### Costs and benefits
+
+There are no costs for the project. The benefit of the project upon success would hopefully be a passing grade.
 
 <br>
 <br>
