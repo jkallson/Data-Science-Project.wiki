@@ -1,4 +1,4 @@
-*Gathering data
+* Gathering data
     * Outline data requirements
     * Verify data availability
     * Define selection criteria
