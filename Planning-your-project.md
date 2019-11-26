@@ -1,0 +1,2 @@
+* Make a detailed plan of your project with a list of tasks. There should be at least 5 tasks. Specify how many hours each team member is going to contribute to each task.
+* List the methods and tools that you plan to use. Add any comments about the tasks that you think are important to clarify.
