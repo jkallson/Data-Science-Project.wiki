@@ -29,6 +29,11 @@ TODO: Job satisfaction measurement
 ### Terminology
 ### Costs and benefits
 
+<br>
+<br>
+<br>
+<br>
+
 https://courses.cs.ut.ee/MTAT.03.183/2017_fall/uploads/Main/crisp_dm.pdf
 
 * Identifying your business goals
