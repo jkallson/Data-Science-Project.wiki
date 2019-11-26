@@ -2,7 +2,7 @@
 
 ### Background
 
-Since talking about salary is still a bit taboo subject and as a result, some people, especially the ones just entering the job market, have no idea how much they are worth. Therefore it is quite hard to spot whether you are underpaid or not. Another reason for this project is to learn which IT skills are the most beneficial (towards salary) to learn. This helps the developers to choose which language, framework or library to learn.
+Since talking about salary is still a bit taboo subject and as a result, some people, especially the ones just entering the job market, have no idea how much they are worth. Therefore it is quite hard to spot whether you are underpaid or not. Another reason for this project is to learn which IT skills are the most beneficial (for salary) to learn. This helps the developers to choose which language, framework or library to learn.
 
 TODO: job satisfaction background
 
