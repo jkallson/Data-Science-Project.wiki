@@ -8,13 +8,13 @@ TODO: job satisfaction background
 
 ### Business goals
 
-Our goal is to find out how are certain skills affecting developers paycheck. With this knowledge we can help developers, and especially junior developers entering the job market, by predicting their worth based on their skills. We also want to  help the developer community to get insight what are the most required skills in the market right now. By granting this knowledge, this could also be beneficial for the businesses by stabilizing the demand and supply for certain skills.
+Our goal is to find out how are certain skills affecting developers paycheck. With this knowledge we can help developers, and especially junior developers entering the job market, by predicting their worth based on their skills and experience. We also want to  help the developer community to get insight what are the most required skills in the market right now. By granting this knowledge, this could also be beneficial for the businesses by stabilizing the demand and supply for certain skills.
 
 TODO: job satisfaction goals
 
 ### Business success criteria
 
-Our business success criteria would be gaining 
+Our business success criteria would be to gain insight on which skills are most beneficial to earning a good salary and also based on the previous insight, recommend developers what to learn.
 
 TODO: Job satisfaction measurement
 
@@ -27,7 +27,7 @@ To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Surve
 
 ### Requirements, assumptions, and constraints
 
-Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of annual salary predicting with a maximum error of 4000$, list of skills ranked by their earning potential and the secret towards job satisfaction something something...
+Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a model which can predict the approximate salary on the basis of given skills and experience, ranking of how does adding an additional skill to developer's skill-set affect his/her salary, and the secret towards job satisfaction something something...
 
 ### Risks and contingencies
 
@@ -45,11 +45,13 @@ There are no monetary costs for the project but there is a time cost which is at
 
 ### Data-mining goals
 
+Regarding salary predicting based on skills and experience, the goal is to train a model which can predict the annual salary with the precision of plus-minus 2500$.
 
+TODO: Job satisfaction goal
 
 ### Data-mining success criteria
 
-The initial success criteria for predicting the annual salary based on skills would be predictions with a maximum error of 2000$. This can be judged by comparing the results with job offers which have the salary displayed and has about the same requirements as the inputted skills.
+The initial success criteria for predicting the annual salary based on skills would be predictions with a maximum error of 5000$. This can be judged by comparing the results with job offers which have the salary displayed and has about the same requirements as the inputted skills.
 
 <br>
 <br>
