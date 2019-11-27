@@ -14,7 +14,7 @@ TODO: job satisfaction goals
 
 ### Business success criteria
 
-The initial success criteria for predicting the salary based on skills would be predicting with a maximum error of 2000$ (annual salary). This can be judged by comparing the results with job offers which have the salary displayed and has about the same requirements as the inputted skills.
+Our business success criteria would be gaining 
 
 TODO: Job satisfaction measurement
 
@@ -27,7 +27,7 @@ To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Surve
 
 ### Requirements, assumptions, and constraints
 
-Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a salary predicting AI(?), list of skills ranked by their earning potential and the secret towards job satisfaction something something...
+Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of annual salary predicting with a maximum error of 4000$, list of skills ranked by their earning potential and the secret towards job satisfaction something something...
 
 ### Risks and contingencies
 
@@ -40,6 +40,16 @@ Developer - Software developer
 ### Costs and benefits
 
 There are no monetary costs for the project but there is a time cost which is at least 30 man-hours per team member so in total of at least 60 man-hours. The benefit of the project upon success would hopefully be a passing grade.
+
+## Defining your data-mining goals
+
+### Data-mining goals
+
+
+
+### Data-mining success criteria
+
+The initial success criteria for predicting the annual salary based on skills would be predictions with a maximum error of 2000$. This can be judged by comparing the results with job offers which have the salary displayed and has about the same requirements as the inputted skills.
 
 <br>
 <br>
