@@ -25,13 +25,15 @@ TODO: Job satisfaction measurement
 
 To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) with nearly 90,000 respondents and up to 84 questions (number of questions depends on how the respondent answers to questions). To find more precise result of how certain skills are affecting salary, we are using the average salary data (link) of x countries to find how does the respondents salary relate to their corresponding country's average salary.
 
+TODO: Add average salary data set link
+
 ### Requirements, assumptions, and constraints
 
 Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a model which can predict the approximate salary on the basis of given skills and experience, ranking of how does adding an additional skill to developer's skill-set affect his/her salary, and the secret towards job satisfaction something something...
 
 ### Risks and contingencies
 
-Risks for this project are the lack of time and there might also occur lack of motivation on some days. Contingencies for these risks are continuous hard working and not leaving the work on the day before deadline.
+Risks for this project are the lack of time and there might also occur lack of motivation on some days. Contingencies for these risks are continuous hard working and not leaving most of the work on the day before deadline.
 
 ### Terminology
 
