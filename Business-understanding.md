@@ -23,7 +23,7 @@ TODO: Job satisfaction measurement
 
 ### Inventory of resources
 
-To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) with nearly 90,000 respondents and up to 84 questions. To find more precise result of how certain skills are affecting salary, we are using the average salary data (link) of x countries to find how does the respondents salary relate to their corresponding country's average salary.
+To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) with nearly 90,000 respondents and up to 84 questions (number of questions depends on how the respondent answers to questions). To find more precise result of how certain skills are affecting salary, we are using the average salary data (link) of x countries to find how does the respondents salary relate to their corresponding country's average salary.
 
 ### Requirements, assumptions, and constraints
 
