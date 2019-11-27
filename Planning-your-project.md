@@ -5,9 +5,9 @@ For this project, we plan to use Github to store jupyter notebooks and documenta
 
 ## Salary based on skills and experience tasks
 
-To complete step number 1, the initial plan is to find a data set with average salaries of each country. Since there are about 170 unique countries in the answers, it might be difficult to find such one certain data set that has all of these 170 countries. Since I do not think it would be good to combine different average salary data sets because of the different methodologies, I think I would have to drop some of the respondents answers because of the insufficient data about their country's average salary. An initial acceptable amount of answers to lose due to insufficient data would be about 4000. 
+To complete step number one, the initial plan is to find a data set with average salaries of each country. Since there are about 170 unique countries in the answers, it might be difficult to find such one certain data set that has all of these 170 countries. Since I do not think it would be good to combine different average salary data sets because of the different methodologies, I think I would have to drop some of the respondents answers because of the insufficient data about their country's average salary. An initial acceptable amount of answers to lose due to insufficient data would be about 4000. 
 
-Testing the model would consist of 2 methodologies. The first one would be testing on test data and the second one would be testing on real job offers which have specified required skills, experience and offered salary.
+Testing the model would consist of two methodologies. The first one would be testing on test data and the second one would be testing on real job offers which have specified required skills, experience and offered salary.
 
 | Nr | Task | Estimated time |
 |----|------|----------------|
