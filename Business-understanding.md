@@ -1,6 +1,5 @@
-## Identifying your business goals
-
-##### Table of Contents  
+##### Table of Contents
+[Identifying your business goals](#Identifying-your-business-goals)  
 [Background](#Background)  
 [Business goals](#business-goals)  
 [Business success criteria](#Business-success-criteria)  
@@ -14,7 +13,7 @@
 [Data-mining goals](#Data-mining-goals) <br>
 [Data-mining success criteria](#Data-mining-success-criteria) <br>
 
-<a name="headers"/>
+## Identifying your business goals
 
 ### Background
 
