@@ -1,7 +1,7 @@
 * Make a detailed plan of your project with a list of tasks. There should be at least 5 tasks. Specify how many hours each team member is going to contribute to each task.
 * List the methods and tools that you plan to use. Add any comments about the tasks that you think are important to clarify.
 
-For this project, we plan to use Github to store jupyter notebooks and documentation on Github Wiki. Business understanding and data understanding will each have their own wiki page and the process of work will be documented either on wiki or inside the notebooks.
+For this project, we plan to use Github to store jupyter notebooks and the Github Wiki will contain the documentation of the project. Business understanding and data understanding will each have their own wiki page and the process of work will be documented either on wiki or inside the notebooks.
 
 ## Salary based on skills and experience tasks
 
