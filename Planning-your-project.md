@@ -3,7 +3,7 @@
 
 For this project, we plan to use Github to store jupyter notebooks and the Github Wiki will contain the documentation of the project. Business understanding and data understanding will each have their own wiki page and the process of work will be documented either on wiki or inside the notebooks.
 
-## Salary based on skills and experience tasks
+## Tasks of salary based on skills and experience
 
 To complete step number one, the initial plan is to find a data set with average salaries of each country. Since there are about 170 unique countries in the answers, it might be difficult to find such one certain data set that has all of these 170 countries. Since I do not think it would be good to combine different average salary data sets because of the different methodologies, I think I would have to drop some of the respondents answers because of the insufficient data about their country's average salary. An initial acceptable amount of answers to lose due to insufficient data would be about 4000. 
 
