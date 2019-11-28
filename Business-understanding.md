@@ -1,5 +1,21 @@
 ## Identifying your business goals
 
+##### Table of Contents  
+[Background](#Background)  
+[Business goals](#business-goals)  
+[Business success criteria](#Business-success-criteria)  
+[Assessing your situation](#Assessing-your-situation) <br>
+[Inventory of resources](#Inventory-of-resources) <br>
+[Requirements, assumptions, and constraints](#Requirements-assumptions-and-constraints) <br>
+[Risks and contingencies](#Risks-and-contingencies) <br>
+[Terminology](#Terminology) <br>
+[Costs and benefits](#Costs-and-benefits) <br>
+[Defining your data-mining goals](#Defining-your-data-mining-goals) <br>
+[Data-mining goals](#Data-mining-goals) <br>
+[Data-mining success criteria](#Data-mining-success-criteria) <br>
+
+<a name="headers"/>
+
 ### Background
 
 Since talking about salary is still a bit taboo subject and as a result, some people, especially the ones just entering the job market, have no idea how much they are worth. Therefore it is quite hard to spot whether you are underpaid or not. Another reason for this project is to learn which IT skills are the most beneficial (for salary) to learn. This helps the developers to choose which language, framework or library to learn.
