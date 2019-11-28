@@ -11,7 +11,7 @@ Testing the model would consist of two methodologies. The first one would be tes
 
 | Nr | Task | Estimated time |
 |----|------|----------------|
-| 1 | Calculate new salaries based on respondents country's average salary | 4 hours |
+| 1 | Find the average salary data & calculate new salaries based on respondents country's average salary | 4 hours |
 | 2 | Choose the features on which basis to train the model | 2 hours | 
 | 3 | Cleaning data | 5 hours |
 | 4 | Analyzing and trying different models and choosing the right model for the job | 10 hours |
