@@ -19,13 +19,13 @@
 
 Since talking about salary is still a bit taboo subject and as a result, some people, especially the ones just entering the job market, have no idea how much they are worth. Therefore it is quite hard to spot whether you are underpaid or not. Another reason for this project is to learn which IT skills are the most beneficial (for salary) to learn. This helps the developers to choose which language, framework or library to learn.
 
-Most of the IT students that are entering the job market are making assumptions about different positions that IT job market has to offer. They might think that certain job’s name sounded cool so this means that it is going to be fun and satisfying to work there. That is not always the case. The reason behind this research is to find out what factors are impacting job satisfaction the most and if there are certain combinations which will improve the probability of high job satisfaction.
+Most of the IT students that are entering the job market are making assumptions about different positions that IT job market has to offer and they might make an assumption that it does not matter what kind of skills I possess at the moment, working in IT sector is always going to be satisfying. That is not always the case. The reason behind this research is to find out what factors are impacting job satisfaction the most and if there are certain combinations which will improve the probability of high job satisfaction.
 
 ### Business goals
 
 Our goal is to find out how are certain skills affecting developers paycheck. With this knowledge we can help developers, and especially junior developers entering the job market, by predicting their worth based on their skills and experience. We also want to  help the developer community to get insight what are the most required skills in the market right now. By granting this knowledge, this could also be beneficial for the businesses by stabilizing the demand and supply for certain skills.
 
-Our goal is to find out how certain skills and traits are affecting the job satisfaction so that developers who are currently looking for a job or wanting to improve their job satisfaction can see if learning something will probably make the job more satisfying or they could save their time and not take the job because most of the workers are not happy with the job.
+Our goal is to find out how certain skills and traits are affecting the job satisfaction so that developers who are currently looking for a job can see if the skills they possess and the traits they have are going to make them satisfied with their work in their future or not. Also developers would be able to see if learning something or improving something is going to raise their job satisfaction in the future.
 
 ### Business success criteria
 
