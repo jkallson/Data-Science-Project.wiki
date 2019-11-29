@@ -70,6 +70,8 @@ The goal for job satisfaction is to train a model which can predict the job sati
 
 The initial success criteria for predicting the annual salary based on skills would be predictions with a maximum error of 5000$. This can be judged by comparing the results with job offers which have the salary displayed and has about the same requirements as the inputted skills.
 
+The initial success criteria for predicting the job satisfaction would be predictions with a maximum error of 2. This can be judged by comparing the test dataset we created earlier.
+
 <br>
 <br>
 <br>
