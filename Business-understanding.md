@@ -31,7 +31,7 @@ Our goal is to find out how certain skills and traits are affecting the job sati
 
 Our business success criteria would be to gain insight on which skills are most beneficial to earning a good salary and also based on the previous insight, recommend developers what to learn.
 
-TODO: Job satisfaction measurement
+Our business success criteria would be to figure out what skills and traits are impacting job satisfaction the most so that we could recommend developers what to learn and what is not that important to have a high job satisfaction.
 
 
 ## Assessing your situation
