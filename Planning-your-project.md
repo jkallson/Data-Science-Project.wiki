@@ -22,4 +22,19 @@ Testing the model would consist of two methodologies. The first one would be tes
 | | **Total** | **30 hours** |
 
 
-TODO: job satisfaction estimation
+## Tasks for finding the model to predict job satisfaction
+
+As this topic is not really affected by the country that the survey participant lives in I am only going to use the [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) survey_results_public dataset. My plan is to first make myself familiar with the data and then start working with the data. I am going to train different models and test these models to find out which work best with this dataset. My initial plan is to use the machine learning algorithms that were taught to us during the course (for example KNN, Decision Tree etc). After I have finished creating these models I will analyze them and figure out which ones are working the best and then try to improve them. All of this work will be done in Jupyter Notebook.
+
+| Nr | Task | Estimated time |
+|----|------|----------------|
+| 1 |Reading in the dataset and making myself familiar with it | 1-2  hours |
+| 2 |Choose the features on which basis to train the model| 3 hours | 
+| 3 |Cleaning data| 6 hours |
+| 4 |Dividing the dataset into train and test datasets|1 hour |
+| 5 |Using different models and classifiers with train data| 5 hours |
+| 6 |Analyzing the results and selecting the best model| 1 hour |
+| 7 |Improving the selected model/classifier| 5 hours |
+| 8 |Testing the model/classifier even further| 5 hours |
+| 9 |Analyzing test results| 2 hours |
+| | **Total** | **30 hours** |
