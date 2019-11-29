@@ -25,7 +25,7 @@ Most of the IT students that are entering the job market are making assumptions 
 
 Our goal is to find out how are certain skills affecting developers paycheck. With this knowledge we can help developers, and especially junior developers entering the job market, by predicting their worth based on their skills and experience. We also want to  help the developer community to get insight what are the most required skills in the market right now. By granting this knowledge, this could also be beneficial for the businesses by stabilizing the demand and supply for certain skills.
 
-Our goal is to find out how certain skills and traits are affecting the job satisfaction so that developers who are currently looking for a job can see if the skills they possess and the traits they have are going to make them satisfied with their work in their future or not. Also developers would be able to see if learning something or improving something is going to raise their job satisfaction in the future.
+Our goal is to find out how certain skills and traits are affecting the job satisfaction so that developers who are currently looking for a job can see if the skills they possess and the traits they have are going to make them satisfied with their work in their future or not. Also developers would be able to see if learning something or improving something is going to raise their job satisfaction in the future. This research would also be beneficial for businesses as they can see what is making their recruits unhappy and maybe they could fix those problems.
 
 ### Business success criteria
 
@@ -64,7 +64,7 @@ There are no monetary costs for the project but there is a time cost which is at
 
 Regarding salary predicting based on skills and experience, the goal is to train a model which can predict the annual salary with the precision of plus-minus 2500$.
 
-TODO: Job satisfaction goal
+The goal for job satisfaction is to train a model which can predict the job satisfaction with the precision of plus-minus 1 (as in this dataset the job satisfaction is reported as "very satisfied", "slighty unsatisfied" etc i will have to convert these answers into numerical answers so they might not be as accurate as I would had liked)
 
 ### Data-mining success criteria
 
