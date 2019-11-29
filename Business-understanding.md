@@ -44,7 +44,7 @@ TODO: Add average salary data set link
 
 ### Requirements, assumptions, and constraints
 
-Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a model which can predict the approximate salary on the basis of given skills and experience, ranking of how does adding an additional skill to developer's skill-set affect his/her salary, and the secret towards job satisfaction something something...
+Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a model which can predict the approximate salary on the basis of given skills and experience, ranking of how does adding an additional skill to developer's skill-set affect his/her salary, and the secret towards being satisfied with the job that certain developer is working as and the main things that a developer can improve/learn to improve their job satisfaction.
 
 ### Risks and contingencies
 
