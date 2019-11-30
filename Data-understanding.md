@@ -20,14 +20,32 @@
 ## Gathering data
 
 ### Outline data requirements
+TODO:Salary
+
+TODO: Job satisfaction
 
 ### Verify data availability
+TODO: Salary
 
+TODO: Job satisfaction
+
+The data needed for job satisfaction analyzis is available and there are no issues.
 ### Define selection criteria
+TODO: Salary
+
+TODO: Job satisfaction
 
 ## Describing data
+TODO: Salary
+
+TODO: Job satisfaction
 
 ## Exploring data
+TODO: Salary
 
+TODO: Job satisfaction
 
 ## Verifying data quality
+TODO: Salary
+
+TODO: Job satisfaction
