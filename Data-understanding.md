@@ -25,8 +25,9 @@ TODO: Job satisfaction
 
 ### Verify data availability
 TODO: Salary
+All the data needed for the salary model is not present in the Stack Overflow's survey data. Since each country's average salary is different, it would not be precise in predicting the salary for developers that are not from a country that has an average salary similar to some of the most popular countries in the survey (e.g. USA). For that reason, I need data about average salaries to calculate how do the respondents salaries correspond their respective country's average salary.
 
-The data needed for job satisfaction analyzis is available and there are no issues.
+The data needed for job satisfaction analysis is available and there are no issues.
 
 ### Define selection criteria
 TODO: Salary
