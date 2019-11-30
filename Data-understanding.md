@@ -21,7 +21,24 @@
 ### Outline data requirements
 TODO:Salary
 
-TODO: Job satisfaction
+For this research we need to use a survey that was conducted in 2019 to have the results as accurate as possible because if we used a survey that was conducted for example in 2017 the results might not be as relevant today. To find what affects the job satisfaction the most and how we could improve it we need information about the job and the skill level of the person. Here is a list of features that are required before we can start with machine learning:
+*Employment status
+*Education level
+*Years coded
+*Years coded professionally
+*Career satisfaction
+*Job satisfaction
+*Organisation size
+*Developer type
+*Job factors
+*Work hours in a week
+*Work challenge - what are the createst challenged to productivity as a developer
+*Working remotely - how ofter does a developer work remotely
+*Working location
+*Programming languages they have worked with
+*Databases they have worked with
+*Web frameworks they have worked with
+*What development environments they use
 
 ### Verify data availability
 
@@ -33,7 +50,7 @@ The data needed for job satisfaction analysis is available and there are no issu
 
 For salary model, we are going to use [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) and the [average salary data](https://www.numbeo.com/cost-of-living/country_price_rankings?displayCurrency=USD&itemId=105). From the Stack Overflow's data set I will choose features that are about skills and experience. For example the feature LanguageWorkedWith shows which programming languages the developer has used for his/her work and the YearsCodePro field which shows how much professional experience does the developer have in his/her field.
 
-For job satisfaction machine learning algorithm we are going to use [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) dataset called survey_results_public. From this dataset we are going to use most of the features that are presented to us but I am going to eliminate the features that can not be changed by a person or are not important for this algorithm (for example age, info about survey length, info about the difficulty of the survey etc.).
+For job satisfaction machine learning algorithm we are going to use [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) dataset called survey_results_public. From this dataset I am going to use most of the features that are presented but I am going to eliminate the features that can not be changed by a person or are not important for this algorithm (for example age, info about survey length, info about the difficulty of the survey etc.).
 
 ## Describing data
 TODO: Salary
