@@ -22,23 +22,23 @@
 TODO:Salary
 
 For this research we need to use a survey that was conducted in 2019 to have the results as accurate as possible because if we used a survey that was conducted for example in 2017 the results might not be as relevant today. To find what affects the job satisfaction the most and how we could improve it we need information about the job and the skill level of the person. Here is a list of features that are required before we can start with machine learning:
-*Employment status
-*Education level
-*Years coded
-*Years coded professionally
-*Career satisfaction
-*Job satisfaction
-*Organisation size
-*Developer type
-*Job factors
-*Work hours in a week
-*Work challenge - what are the createst challenged to productivity as a developer
-*Working remotely - how ofter does a developer work remotely
-*Working location
-*Programming languages they have worked with
-*Databases they have worked with
-*Web frameworks they have worked with
-*What development environments they use
+* Employment status
+* Education level
+* Years coded
+* Years coded professionally
+* Career satisfaction
+* Job satisfaction
+* Organisation size - approximately how many people are employed by the company or organization they work for?
+* Developer type 
+* Job factors
+* Work hours in a week
+* Work challenge - what are the createst challenged to productivity as a developer
+* Working remotely - how ofter does a developer work remotely
+* Working location
+* Programming languages they have worked with
+* Databases they have worked with
+* Web frameworks they have worked with
+* What development environments they use
 
 ### Verify data availability
 
