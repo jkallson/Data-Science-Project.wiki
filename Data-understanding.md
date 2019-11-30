@@ -1,11 +1,3 @@
-* Gathering data
-    * Outline data requirements
-    * Verify data availability
-    * Define selection criteria
-* Describing data
-* Exploring data
-* Verifying data quality
-
 ##### Table of Contents
 [Identifying your business goals](#Identifying-your-business-goals)  
 [Gathering data](#Gathering-data) <br>
@@ -69,12 +61,7 @@ For this research we have [Stack Overflow's 2019 Annual Developer Survey](https:
 TODO: võid siia lisada midagi enda teema kohta, aga see suht üldine vastus peaks sobima küll
 ## Exploring data
 
-We have discovered that this survey was conducted as a multiple choice answers survey so analyzing data will be much easier because in most of the features there are 5 different answers and there can not be any typos. We need to put more attention to features like age where users were allowed to type their own answer.
-
-TODO: see poolik, pean hiljem edasi editima
-TODO: Salary
-
-TODO: Job satisfaction
+We have discovered that this survey was conducted as a multiple choice answers survey so analyzing data will be much easier because in most of the features there are 5 different answers and there can not be any typos. We need to put more attention to features like age where users were allowed to type their own answer. In this research we are only going to use the answers of the people who are currently actively working which means that we are going to use 77380 answers and not going to use 9761 answers. The amount of answers we are not going to use might be different for each research goal as we will clean the data independently to our best understanding. Overall we have enough data to conduct this research and the data we have is good enough but needs some refactoring.
 
 ## Verifying data quality
 
