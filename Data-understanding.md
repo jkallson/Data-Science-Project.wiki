@@ -69,7 +69,7 @@ For this research we have [Stack Overflow's 2019 Annual Developer Survey](https:
 TODO: võid siia lisada midagi enda teema kohta, aga see suht üldine vastus peaks sobima küll
 ## Exploring data
 
-We have discovered that this survey was conducted as a multiple choice answers survey so analyzing data will be much easier because in most of the features there are 5 different answers and there can not be any typos. We need to put more attention to features like age where user was allowed to type their own answer.
+We have discovered that this survey was conducted as a multiple choice answers survey so analyzing data will be much easier because in most of the features there are 5 different answers and there can not be any typos. We need to put more attention to features like age where users were allowed to type their own answer.
 
 TODO: see poolik, pean hiljem edasi editima
 TODO: Salary
