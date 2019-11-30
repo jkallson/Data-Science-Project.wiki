@@ -53,6 +53,42 @@ For salary model, we are going to use [Stack Overflow's 2019 Annual Developer Su
 For job satisfaction machine learning algorithm we are going to use [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) dataset called survey_results_public. From this dataset I am going to use most of the features that are presented but I am going to eliminate the features that can not be changed by a person or are not important for this algorithm (for example age, info about survey length, info about the difficulty of the survey etc.).
 
 ## Describing data
+For this research we have [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) which contains two datasets - one dataset which has information about how the survey was conducted (what was asked from the people who participated in this survey) and another dataset which contains all of the answers of this survey. These datasets are csv type files and we are going to use Jupyter Notebook and pandas to work with this data. In the survey there were 85 questions and this survey got 88883 answers. Here is a description of every feature the results dataset has to offer:
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+v
+* 
+
 TODO: Salary
 
 TODO: Job satisfaction
