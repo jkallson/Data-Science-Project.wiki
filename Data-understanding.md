@@ -24,13 +24,14 @@ TODO:Salary
 TODO: Job satisfaction
 
 ### Verify data availability
-TODO: Salary
+
 All the data needed for the salary model is not present in the Stack Overflow's survey data. Since each country's average salary is different, it would not be precise in predicting the salary for developers that are not from a country that has an average salary similar to some of the most popular countries in the survey (e.g. USA). For that reason, I need data about average salaries to calculate how do the respondents salaries correspond their respective country's average salary.
 
 The data needed for job satisfaction analysis is available and there are no issues.
 
 ### Define selection criteria
-TODO: Salary
+
+For salary model, we are going to use [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) and the [average salary data](https://www.numbeo.com/cost-of-living/country_price_rankings?displayCurrency=USD&itemId=105). From the Stack Overflow's data set I will choose features that are about skills and experience. For example the feature LanguageWorkedWith shows which programming languages the developer has used for his/her work and the YearsCodePro field which shows how much professional experience does the developer have in his/her field.
 
 For job satisfaction machine learning algorithm we are going to use [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) dataset called survey_results_public. From this dataset we are going to use most of the features that are presented to us but I am going to eliminate the features that can not be changed by a person or are not important for this algorithm (for example age, info about survey length, info about the difficulty of the survey etc.).
 
