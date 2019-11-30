@@ -62,6 +62,5 @@ TODO: Salary
 TODO: Job satisfaction
 
 ## Verifying data quality
-TODO: Salary
 
-TODO: Job satisfaction
+We have examined the data and came to a conclusion that this data is good enough to support our goals although it needs some refactoring. For example job satisfaction feature needs to be changed from answers like "very satisfied", "slightly unsatisfied" to numeric values so it would easier to analyze them. For the salary model creation we are going to use an alternative data resource since each countries average salary is different so it would not be precise to predict the salary for developers that are not from a country that has an average salary similar to some of the most popular countries in the survey (e.g. USA). For that reason we need data about average salaries to calculate how do the respondents salaries correspond their respective country's average salary.
