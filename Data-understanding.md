@@ -53,46 +53,9 @@ For salary model, we are going to use [Stack Overflow's 2019 Annual Developer Su
 For job satisfaction machine learning algorithm we are going to use [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) dataset called survey_results_public. From this dataset I am going to use most of the features that are presented but I am going to eliminate the features that can not be changed by a person or are not important for this algorithm (for example age, info about survey length, info about the difficulty of the survey etc.).
 
 ## Describing data
-For this research we have [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) which contains two datasets - one dataset which has information about how the survey was conducted (what was asked from the people who participated in this survey) and another dataset which contains all of the answers of this survey. These datasets are csv type files and we are going to use Jupyter Notebook and pandas to work with this data. In the survey there were 85 questions and this survey got 88883 answers. Here is a description of every feature the results dataset has to offer:
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-v
-* 
+For this research we have [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) which contains two datasets - one dataset which has information about how the survey was conducted (what was asked from the people who participated in this survey) and another dataset which contains all of the answers of this survey. These datasets are csv type files and we are going to use Jupyter Notebook and pandas to work with this data. In the survey there were 85 questions and this survey got 88883 answers. This dataset contains information about the respondent employment status, education level, job, personal information (what sex are they, ethnicity, dependents etc), skill level (what programming languages they know or they have worked with etc), job and career satisfaction and there are also some other questions which describe how much they are into software developing in general (do they code as a hobby, do they contribute to open source projects). The data that is given to us in this survey is sufficient enough to use it for machine learning but the data needs some refactoring. For example the job satisfaction feature answers are "very satisfied", "slighly unsatisfied" etc so I would change those answers to numbers from 0-10 meaning 0 is very unsatisfied and 10 is very satisfied so we would get a better overview of the job satisfaction level.
 
-TODO: Salary
-
-TODO: Job satisfaction
-
+TODO: võid siia lisada midagi enda teema kohta, aga see suht üldine vastus peaks sobima küll
 ## Exploring data
 TODO: Salary
 
