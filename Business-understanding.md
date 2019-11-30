@@ -40,8 +40,6 @@ Our business success criteria would be to figure out what skills and traits are 
 
 To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Survey](https://drive.google.com/file/d/1QOmVDpd8hcVYqqUXDXf68UMDWQZP0wQV/view) with nearly 90,000 respondents and up to 84 questions (number of questions depends on how the respondent answers to questions). To find more precise result of how certain skills are affecting salary, we are using the [average salary data](https://www.numbeo.com/cost-of-living/country_price_rankings?displayCurrency=USD&itemId=105) of 94 countries to find how does the respondents salary relate to their corresponding country's average salary.
 
-TODO: Add average salary data set link
-
 ### Requirements, assumptions, and constraints
 
 Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a model which can predict the approximate salary on the basis of given skills and experience, ranking of how does adding an additional skill to developer's skill-set affect his/her salary, and the secret towards being satisfied with the job that certain developer is working as and the main things that a developer can improve/learn to improve their job satisfaction.
@@ -71,37 +69,3 @@ The goal for job satisfaction is to train a model which can predict the job sati
 The initial success criteria for predicting the annual salary based on skills would be predictions with a maximum error of 5000$. This can be judged by comparing the results with job offers which have the salary displayed and has about the same requirements as the inputted skills.
 
 The initial success criteria for predicting the job satisfaction would be predictions with a maximum error of 2. This can be judged by comparing the test dataset we created earlier.
-
-<br>
-<br>
-<br>
-<br>
-
-https://courses.cs.ut.ee/MTAT.03.183/2017_fall/uploads/Main/crisp_dm.pdf
-
-* Identifying your business goals
-    * Background
-        * Explain the business situation that drives the project. This
-          item, like many that follow, amounts only to a few paragraphs.
-    * Business goals
-        * Define what your organization intends to accomplish with
-          the project. This is usually a broader goal than you, as a data miner, can
-          accomplish independently. For example, the business goal might be to
-          increase sales from a holiday ad campaign by 10 percent year over year.
-    * Business success criteria
-        * Define how the results will be measured.
-          Try to get clearly defined quantitative success criteria. If you must use
-          subjective criteria (hint: terms like gain insight or get a handle on imply
-          subjective criteria), at least get agreement on exactly who will judge
-          whether or not those criteria have been fulfilled.
-* Assessing your situation
-    * Inventory of resources
-    * Requirements, assumptions, and constraints
-    * Risks and contingencies
-    * Terminology
-    * Costs and benefits
-* Defining your data-mining goals
-    * Data-mining goals
-    * Data-mining success criteria
-
-
