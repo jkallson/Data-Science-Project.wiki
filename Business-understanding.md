@@ -42,7 +42,7 @@ To achieve our goals, we are using [Stack Overflow's 2019 Annual Developer Surve
 
 ### Requirements, assumptions, and constraints
 
-Project must be completed on x date. The poster must be finished by y date. By the end of the project, the acceptable finished work consists of a model which can predict the approximate salary on the basis of given skills and experience, ranking of how does adding an additional skill to developer's skill-set affect his/her salary, and the secret towards being satisfied with the job that certain developer is working as and the main things that a developer can improve/learn to improve their job satisfaction.
+Project must be completed by 16.12.2019. The poster must be finished by 16.12.2019. By the end of the project, the acceptable finished work consists of a model which can predict the approximate salary on the basis of given skills and experience, ranking of how does adding an additional skill to developer's skill-set affect his/her salary, and the secret towards being satisfied with the job that certain developer is working as and the main things that a developer can improve/learn to improve their job satisfaction.
 
 ### Risks and contingencies
 
