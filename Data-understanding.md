@@ -34,8 +34,9 @@ For this research we need to use a survey that was conducted in 2019 to have the
 For the salary model I intend to use only features that are about the respondent's skills and experience. Since the questions about skills were a multi-option questions, I have to make each answer a separate feature and then indicate whether the respondent has the skill or not with binomial value (0 if he/she does not have the skill and 1 if he/she has the skill). Regarding the developer's experience, I have a two choices. I can use the "Years coded" feature which indicates how long has the developer been coding or I can use the "Years coded pro" which indicates how long has the developer been coding professionally. I am going to opt for "Years coded pro" because coding professionally indicates a proficiency in the skill, meanwhile the "Years coded" might not indicate proficiency and therefore could not always be listed as a skill but a hobby. Since "Years coded pro" feature includes a non-numerical answer "Less than 1 year" then I have to convert that answer to 0 for the model.
 I might also include features like what level of education does the respondent have and some of the behavioral features like the operating system preference. Behavioral features will not be included in the final result but rather would be used to get insight if there are some interesting notes about developer preferences affecting their salary somehow.
 
-
+<br/>
 List of features to be used for the salary model (on the left is the feature name in the data set and on the right is the question proposed to the respondent):
+
 * LanguageWorkedWith - Which of the following programming, scripting, and markup languages have you done extensive development work in over the past year?
 * DatabaseWorkedWith - Which of the following database environments have you done extensive development work in over the past year?
 * PlatformWorkedWith - Which of the following platforms have you done extensive development work for over the past year?   
