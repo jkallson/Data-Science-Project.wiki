@@ -34,4 +34,4 @@ As this topic is not really affected by the country that the survey participant 
 | 7 |Improving the selected model/classifier| 5 hours |
 | 8 |Testing the model/classifier even further| 5 hours |
 | 9 |Analyzing test results| 2 hours |
-| | **Total** | **30 hours** |
+| | **Total** | **30-40 hours** |
