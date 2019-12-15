@@ -10,5 +10,3 @@
 | 8 | Testing the model | 5 hours | - |
 | 9 | Creating the post| 3-4 hours | 2 |
 | | **Total** | **30-40 hours** | **39 hours** |
-
-....
